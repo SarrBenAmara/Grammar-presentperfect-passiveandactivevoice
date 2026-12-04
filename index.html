@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Grammar Laboratory – Present Perfect Active &amp; Passive | Mrs Sarra Ben Amara</title>
+<meta name="description" content="Year 9 Cambridge Global English, Unit 4: Science – animated grammar lesson on the present perfect active and passive voice.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="player">
+  <div id="viewport">
+    <div id="stage">
+      <!-- ============ LABORATORY BACKGROUND ============ -->
+      <svg id="lab" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0f2140"/><stop offset=".7" stop-color="#0a172e"/><stop offset="1" stop-color="#060e1d"/>
+          </linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#050b1f"/><stop offset="1" stop-color="#1b2b5e"/>
+          </linearGradient>
+          <radialGradient id="planetG" cx=".35" cy=".35" r=".7">
+            <stop offset="0" stop-color="#ffd3a1"/><stop offset=".55" stop-color="#e2793f"/><stop offset="1" stop-color="#6b2a12"/>
+          </radialGradient>
+          <linearGradient id="liqG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+          <linearGradient id="liqP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+          <linearGradient id="liqO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#c2410c"/></linearGradient>
+          <linearGradient id="liqB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#94a3b8"/><stop offset=".5" stop-color="#e2e8f0"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+          <pattern id="hex" width="56" height="97" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
+            <path d="M28 0 L56 16 L56 48 L28 64 L0 48 L0 16 Z M28 64 L28 97" fill="none" stroke="#1e3a66" stroke-width="1.2" opacity=".45"/>
+          </pattern>
+        </defs>
+        <rect width="1920" height="1080" fill="url(#wall)"/>
+        <rect width="1920" height="760" fill="url(#hex)"/>
+        <!-- ceiling lights -->
+        <g class="ceil">
+          <rect x="200" y="0" width="420" height="16" rx="6" fill="#cfe8ff" opacity=".85"/>
+          <rect x="1300" y="0" width="420" height="16" rx="6" fill="#cfe8ff" opacity=".85"/>
+          <path d="M200 16 L120 300 L700 300 L620 16Z" fill="#9cc9ff" opacity=".05"/>
+          <path d="M1300 16 L1220 300 L1800 300 L1720 16Z" fill="#9cc9ff" opacity=".05"/>
+        </g>
+        <!-- observatory window -->
+        <g id="win">
+          <rect x="110" y="80" width="540" height="380" rx="22" fill="url(#sky)" stroke="#2d4a7c" stroke-width="10"/>
+          <g class="stars" fill="#fff">
+            <circle cx="170" cy="140" r="2.5"/><circle cx="260" cy="210" r="2"/><circle cx="340" cy="120" r="3"/><circle cx="560" cy="150" r="2"/>
+            <circle cx="600" cy="300" r="2.5"/><circle cx="200" cy="350" r="2"/><circle cx="420" cy="400" r="2"/><circle cx="300" cy="300" r="1.6"/>
+            <circle cx="500" cy="230" r="1.6"/><circle cx="150" cy="260" r="1.6"/>
+          </g>
+          <g class="planet">
+            <circle cx="470" cy="260" r="62" fill="url(#planetG)"/>
+            <ellipse cx="470" cy="262" rx="112" ry="22" fill="none" stroke="#fcd9b0" stroke-width="6" opacity=".8" transform="rotate(-14 470 262)"/>
+          </g>
+          <line x1="380" y1="80" x2="380" y2="460" stroke="#2d4a7c" stroke-width="8"/>
+          <line x1="110" y1="270" x2="650" y2="270" stroke="#2d4a7c" stroke-width="6" opacity=".6"/>
+        </g>
+        <!-- shelves -->
+        <g id="shelves">
+          <rect x="1240" y="250" width="600" height="14" rx="4" fill="#33507f"/>
+          <rect x="1240" y="470" width="600" height="14" rx="4" fill="#33507f"/>
+          <g class="flask f1"><path d="M1290 150 h30 v40 l40 60 h-110 l40 -60z" fill="#cfe3ff" opacity=".25" stroke="#9cc4ff" stroke-width="3"/><path d="M1262 232 l18 -26 h50 l18 26 z" fill="url(#liqG)"/></g>
+          <g class="flask"><rect x="1400" y="150" width="34" height="100" rx="14" fill="#cfe3ff" opacity=".2" stroke="#9cc4ff" stroke-width="3"/><rect x="1403" y="195" width="28" height="52" rx="12" fill="url(#liqP)"/></g>
+          <g class="flask"><rect x="1450" y="170" width="34" height="80" rx="14" fill="#cfe3ff" opacity=".2" stroke="#9cc4ff" stroke-width="3"/><rect x="1453" y="205" width="28" height="42" rx="12" fill="url(#liqO)"/></g>
+          <g class="flask"><circle cx="1580" cy="210" r="40" fill="#cfe3ff" opacity=".2" stroke="#9cc4ff" stroke-width="3"/><rect x="1568" y="140" width="24" height="40" fill="#cfe3ff" opacity=".2" stroke="#9cc4ff" stroke-width="3"/><path d="M1542 220 a40 40 0 0 0 76 0z" fill="url(#liqB)"/></g>
+          <g class="books"><rect x="1680" y="160" width="26" height="90" fill="#1d4ed8"/><rect x="1710" y="150" width="30" height="100" fill="#0f766e"/><rect x="1744" y="170" width="22" height="80" fill="#b45309"/><rect x="1770" y="160" width="28" height="90" fill="#7c3aed" transform="rotate(8 1784 250)"/></g>
+          <g><rect x="1290" y="380" width="120" height="90" rx="10" fill="#14243f" stroke="#3b5b8f" stroke-width="4"/><path class="dna" d="M1310 400 q25 25 0 50 M1340 400 q-25 25 0 50" stroke="#5eead4" stroke-width="4" fill="none"/><circle cx="1385" cy="425" r="16" fill="none" stroke="#f59e0b" stroke-width="4"/></g>
+          <g class="flask"><path d="M1480 360 h24 v40 l34 64 h-92 l34 -64z" fill="#cfe3ff" opacity=".22" stroke="#9cc4ff" stroke-width="3"/><path d="M1456 450 l14 -24 h44 l14 24 z" fill="url(#liqO)"/></g>
+          <g><circle cx="1650" cy="415" r="48" fill="#13213a" stroke="#3b5b8f" stroke-width="4"/><g class="atom"><ellipse cx="1650" cy="415" rx="40" ry="14" fill="none" stroke="#60a5fa" stroke-width="3"/><ellipse cx="1650" cy="415" rx="40" ry="14" fill="none" stroke="#c084fc" stroke-width="3" transform="rotate(60 1650 415)"/><ellipse cx="1650" cy="415" rx="40" ry="14" fill="none" stroke="#34d399" stroke-width="3" transform="rotate(-60 1650 415)"/></g><circle cx="1650" cy="415" r="7" fill="#fbbf24"/></g>
+        </g>
+        <!-- bench -->
+        <rect x="0" y="760" width="1920" height="34" fill="#334e7a"/>
+        <rect x="0" y="794" width="1920" height="286" fill="#0c1729"/>
+        <g stroke="#1c2f50" stroke-width="4"><line x1="380" y1="800" x2="380" y2="1080"/><line x1="760" y1="800" x2="760" y2="1080"/><line x1="1140" y1="800" x2="1140" y2="1080"/><line x1="1520" y1="800" x2="1520" y2="1080"/></g>
+        <!-- microscope -->
+        <g id="micro" transform="translate(250 520)">
+          <rect x="-10" y="225" width="150" height="18" rx="6" fill="#1e293b"/>
+          <path d="M100 225 V120 Q100 90 70 80" stroke="#cbd5e1" stroke-width="22" fill="none" stroke-linecap="round"/>
+          <rect x="18" y="150" width="90" height="12" rx="4" fill="#94a3b8"/>
+          <g transform="rotate(-28 50 60)"><rect x="34" y="0" width="34" height="120" rx="8" fill="url(#metal)"/><rect x="28" y="-14" width="46" height="20" rx="6" fill="#475569"/></g>
+          <circle class="mlight" cx="60" cy="178" r="9" fill="#5eead4"/>
+        </g>
+        <!-- test tube rack -->
+        <g id="rack" transform="translate(480 620)">
+          <rect x="0" y="110" width="220" height="22" rx="6" fill="#7c5a3a"/><rect x="0" y="50" width="220" height="14" rx="4" fill="#7c5a3a"/>
+          <g class="tube"><rect x="20" y="0" width="28" height="130" rx="13" fill="#e0f2fe" opacity=".25" stroke="#bae6fd" stroke-width="3"/><rect x="23" y="60" width="22" height="66" rx="10" fill="url(#liqB)"/></g>
+          <g class="tube"><rect x="70" y="0" width="28" height="130" rx="13" fill="#e0f2fe" opacity=".25" stroke="#bae6fd" stroke-width="3"/><rect x="73" y="40" width="22" height="86" rx="10" fill="url(#liqO)"/></g>
+          <g class="tube"><rect x="120" y="0" width="28" height="130" rx="13" fill="#e0f2fe" opacity=".25" stroke="#bae6fd" stroke-width="3"/><rect x="123" y="70" width="22" height="56" rx="10" fill="url(#liqP)"/></g>
+          <g class="tube"><rect x="170" y="0" width="28" height="130" rx="13" fill="#e0f2fe" opacity=".25" stroke="#bae6fd" stroke-width="3"/><rect x="173" y="50" width="22" height="76" rx="10" fill="url(#liqG)"/></g>
+        </g>
+        <!-- big bubbling flask -->
+        <g id="bigflask" transform="translate(800 520)">
+          <path d="M60 0 h60 v90 l70 130 q8 22 -16 22 h-168 q-24 0 -16 -22 l70 -130z" fill="#e0f2fe" opacity=".18" stroke="#bae6fd" stroke-width="4"/>
+          <path d="M14 222 l42 -78 h68 l42 78 q6 18 -14 18 h-124 q-20 0 -14 -18z" fill="url(#liqG)" opacity=".9"/>
+          <g class="bub" fill="#d1fae5"><circle cx="70" cy="200" r="7"/><circle cx="100" cy="215" r="5"/><circle cx="120" cy="190" r="6"/><circle cx="88" cy="175" r="4"/></g>
+          <rect x="44" y="244" width="100" height="16" rx="4" fill="#334155"/>
+        </g>
+        <!-- robot -->
+        <g id="robot" transform="translate(1080 470)">
+          <line x1="90" y1="10" x2="90" y2="-30" stroke="#94a3b8" stroke-width="6"/><circle class="ant" cx="90" cy="-36" r="10" fill="#f59e0b"/>
+          <rect x="20" y="10" width="140" height="110" rx="26" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
+          <rect x="38" y="34" width="104" height="58" rx="18" fill="#0f172a"/>
+          <g class="eyes"><circle cx="68" cy="63" r="11" fill="#38bdf8"/><circle cx="112" cy="63" r="11" fill="#38bdf8"/></g>
+          <rect x="35" y="128" width="110" height="120" rx="22" fill="#e2e8f0" stroke="#64748b" stroke-width="5"/>
+          <rect x="62" y="150" width="56" height="34" rx="8" fill="#0f172a"/><path class="pulse" d="M66 168 h12 l6 -12 l8 24 l6 -12 h18" stroke="#34d399" stroke-width="3" fill="none"/>
+          <g class="arm"><rect x="140" y="140" width="22" height="80" rx="11" fill="#94a3b8"/><circle cx="151" cy="226" r="14" fill="#64748b"/></g>
+          <rect x="18" y="140" width="22" height="80" rx="11" fill="#94a3b8"/>
+          <rect x="45" y="248" width="30" height="40" fill="#64748b"/><rect x="105" y="248" width="30" height="40" fill="#64748b"/>
+        </g>
+        <!-- monitor -->
+        <g id="monitor" transform="translate(1440 560)">
+          <rect x="0" y="0" width="330" height="190" rx="14" fill="#0b1526" stroke="#3b5b8f" stroke-width="6"/>
+          <path class="ecg" d="M10 110 h60 l15 -40 l18 80 l16 -60 l12 20 h70 l14 -30 l14 50 l12 -20 h60" stroke="#34d399" stroke-width="4" fill="none"/>
+          <g fill="#60a5fa" opacity=".7"><rect x="20" y="20" width="60" height="8" rx="4"/><rect x="20" y="36" width="100" height="8" rx="4"/></g>
+          <rect x="150" y="190" width="30" height="20" fill="#334155"/>
+        </g>
+      </svg>
+
+      <!-- colour key -->
+      <div id="key" aria-label="Grammar colour key">
+        <div class="kt">COLOUR KEY</div>
+        <div><i class="sw s"></i>Subject</div>
+        <div><i class="sw h"></i>have / has</div>
+        <div><i class="sw b"></i>been</div>
+        <div><i class="sw v"></i>Past participle (V3)</div>
+        <div><i class="sw o"></i>Object</div>
+        <div><i class="sw x"></i>Mistake</div>
+      </div>
+
+      <div id="board"><div id="chap"></div><div id="bc"></div><div id="qz"></div></div>
+      <div id="full"></div>
+
+      <div id="sarra"><div id="bubble"></div><img src="assets/sarra.webp" alt="Mrs Sarra Ben Amara" draggable="false"></div>
+      <div id="stars"><span>★</span> <b id="starN">0</b></div>
+      <div id="fx"></div>
+      <div id="subs"><span></span></div>
+    </div>
+
+    <!-- start screen -->
+    <div id="start" class="ovl">
+      <div class="st-card">
+        <img src="assets/sarra.webp" alt="" class="st-img">
+        <div class="st-text">
+          <div class="st-tag">Year 9 · Cambridge Global English · Unit 4: Science</div>
+          <h1>The Grammar Laboratory</h1>
+          <h2>Present Perfect Active &amp; Passive Voice</h2>
+          <p class="st-by">with Mrs Sarra Ben Amara</p>
+          <div class="st-btns">
+            <button id="bWatch" class="big"><span>▶</span>Watch the lesson<small>Plays from start to finish like a video</small></button>
+            <button id="bInter" class="big alt"><span>✋</span>Interactive lesson<small>The video stops and you answer</small></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="bigplay" class="ovl hidden"><button aria-label="Play">▶</button></div>
+  </div>
+
+  <!-- controls -->
+  <div id="controls">
+    <div id="prog" role="slider" aria-label="Lesson progress" tabindex="0"><div id="ticks"></div><div id="pfill"></div><div id="pknob"></div><div id="ptip"></div></div>
+    <div class="row">
+      <button id="cPlay" title="Play / pause (Space)">▶</button>
+      <button id="cPrev" title="Previous scene (P)">⏮</button>
+      <button id="cNext" title="Next scene (N)">⏭</button>
+      <button id="cReplay" title="Replay this scene (R)">↺</button>
+      <button id="cRestart" title="Restart lesson">⟲</button>
+      <span id="time">0:00 / 0:00</span>
+      <span id="sceneName"></span>
+      <span class="sp"></span>
+      <button id="cMute" title="Mute (M)">🔊</button>
+      <input id="cVol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+      <button id="cCC" class="on" title="Subtitles (C)">CC</button>
+      <select id="cSpeed" title="Playback speed" aria-label="Playback speed">
+        <option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option>
+      </select>
+      <button id="cMode" title="Switch mode">Mode: Watch</button>
+      <button id="cChap" title="Chapters">☰ Chapters</button>
+      <button id="cFull" title="Full screen (F)">⛶</button>
+    </div>
+    <div id="chapMenu" class="hidden"></div>
+  </div>
+</div>
+<script src="audio/narration.js"></script>
+<script src="js/lesson.js"></script>
+<script src="js/engine.js"></script>
+</body>
+</html>
